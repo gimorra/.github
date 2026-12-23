@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/gimorra"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./gimorra-logo-dark.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gimorra/.github/main/profile/gimorra-logo-dark.png" />
     <img alt="Gimorra" src="./gimorra-logo-light.png" height="120" />
   </picture></a>
   <br />
