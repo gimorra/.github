@@ -1,14 +1,19 @@
 <p align="center">
   <a href="https://github.com/gimorra"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gimorra/.github/main/profile/gimorra-logo-dark.png" />
-    <img alt="Gimorra" src="./gimorra-logo-light.png" height="120" />
+    <img alt="Gimorra" src="./gimorra-logo-light.png" height="64" />
   </picture></a>
-  <br />
-  <strong>Gimorra - an autonomous offensive security agent</strong>
 </p>
 
+<h3 align="center">Autonomous offensive security agent</h3>
+
+<br />
+
 <p align="center">
-  <img alt="An illustrative gimorra scan in six scenes: the scope guard strikes out a denied host, recon passes union onto one attack-surface table, a master agent dispatches four specialist children, probers hunt four asserted premises and refute two, the exploit engine fires eleven exploits and lands five (RCE, SSRF, IDOR, auth bypass and privilege escalation), and the run comes back as one folder with those findings." src="./gimorra-scan.gif" width="900" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gimorra/.github/main/profile/gimorra-scan-dark.gif" />
+    <img alt="An illustrative gimorra scan in six scenes: the scope guard strikes out a denied host, recon passes union onto one attack-surface table, a master agent dispatches four specialist children, probers hunt four asserted premises and refute two, the exploit engine fires eleven exploits and lands five (RCE, SSRF, IDOR, auth bypass and privilege escalation), and the run comes back as one folder with those findings." src="./gimorra-scan-light.gif" width="900" />
+  </picture>
 </p>
 
 Point it at a target and it runs the engagement end to end: **recon → scan → propose PoC → prove → report**.
