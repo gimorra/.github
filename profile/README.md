@@ -1,5 +1,8 @@
 <p align="center">
-  <a href="https://github.com/gimorra"><img alt="Gimorra" src="https://avatars.githubusercontent.com/u/322532366?s=200&v=4" height="120" /></a>
+  <a href="https://github.com/gimorra"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./gimorra-logo-dark.png" />
+    <img alt="Gimorra" src="./gimorra-logo-light.png" height="120" />
+  </picture></a>
   <br />
   <strong>Gimorra - an autonomous offensive security agent</strong>
 </p>
