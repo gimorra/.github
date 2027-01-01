@@ -11,8 +11,10 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" type="image/avif" srcset="https://raw.githubusercontent.com/gimorra/.github/main/profile/gimorra-scan-dark.avif" />
+    <source media="(prefers-color-scheme: light)" type="image/avif" srcset="https://raw.githubusercontent.com/gimorra/.github/main/profile/gimorra-scan-light.avif" />
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gimorra/.github/main/profile/gimorra-scan-dark.gif" />
-    <img alt="An illustrative gimorra scan in six scenes: the scope guard strikes out a denied host, recon passes union onto one attack-surface table, a master agent dispatches four specialist children, probers hunt four asserted premises and refute two, the exploit engine fires eleven exploits and lands five (RCE, SSRF, IDOR, auth bypass and privilege escalation), and the run comes back as one folder with those findings." src="./gimorra-scan-light.gif" width="900" />
+    <img alt="An illustrative gimorra scan in seven scenes: the scope guard strikes out a denied host, recon passes union onto one attack-surface table, a master agent dispatches four specialist children, the sidecar runs your own hunting prompts beside them, probers hunt four asserted premises and refute two, the exploit engine fires eleven exploits and lands five (RCE, SSRF, IDOR, auth bypass and privilege escalation), and the run comes back as one folder with those findings." src="./gimorra-scan-light.gif" width="900" />
   </picture>
 </p>
 
